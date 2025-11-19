@@ -330,3 +330,7 @@ This project showcases a responsive, mobile-first web page using HTML, CSS, and 
 - Try on mobile, tablet, and desktop to ensure everything remains readable and usable.
 - Use accessibility audit tools and emulators to verify best practices are met.
 
+  OUTPUT:
+  ![Uploading Screenshot 2025-11-19 184204.png…]()
+
+
